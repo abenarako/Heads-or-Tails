@@ -2,11 +2,15 @@
 #include <stdlib.h>
 #include <time.h>
 
-int main() {
+int main() { char name[100];
     int heads = 0, tails = 0;
 
     srand(time(NULL));
 
+printf("Who are you?\n");
+    scanf("%99s", name);
+
+    printf("\nHello, %s!\n\n", name);
     printf("Tossing a coin...\n\n");
 
     for (int i = 1; i <= 3; i++) {
